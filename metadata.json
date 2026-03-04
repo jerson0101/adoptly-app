@@ -1,0 +1,9 @@
+{
+  "name": "ADOPTLY 2.0",
+  "description": "SaaS platform for pet adoption, shelter management, and lost pet recovery using AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
